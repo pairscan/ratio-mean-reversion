@@ -8,12 +8,12 @@
 
 ## 1. Создать GitHub-репозиторий
 
-Org `pairscan` и имя репо `ratio-mean-reversion` уже зашиты в `landing.html`, `i18n.py`, всех 4 cornerstone blog-статьях, на странице методологии и в URL'ах badge'ей в README. Не переименовывай — просто матчи существующий slug.
+`pairscan` — это **личный аккаунт** (https://github.com/pairscan). Организацию с таким же именем создать нельзя (у GitHub shared namespace для users и orgs), поэтому репозиторий создаём под личным аккаунтом. На URL ссылок в проде это не влияет — `github.com/pairscan/ratio-mean-reversion` работает одинаково и для user-репо, и для org-репо. Имя `ratio-mean-reversion` уже зашито в `landing.html`, `i18n.py`, всех 4 cornerstone blog-статьях, methodology и в URL'ах badge'ей в README — не переименовывай.
 
-1. Зайди в GitHub под org-овнером (или своим аккаунтом, если org `pairscan` ещё не существует — в этом случае **сначала создай org** на https://github.com/organizations/new, free tier, имя `pairscan`).
-2. Перейди на https://github.com/organizations/pairscan/repositories/new (или https://github.com/new если используешь личный аккаунт).
+1. Зайди в GitHub под аккаунтом `pairscan`.
+2. Перейди на https://github.com/new.
 3. Настройки:
-   - **Owner**: `pairscan` (org) или твой username
+   - **Owner**: `pairscan` (user)
    - **Repository name**: `ratio-mean-reversion`
    - **Description**: `Ratio mean-reversion testing for asset pairs. Hurst exponent + ADF + walk-forward backtest.`
    - **Public**, **БЕЗ** README/license/gitignore (они уже есть локально)
@@ -71,7 +71,7 @@ PyPI выдаёт имена по принципу first-come-first-serve, та�
    - Перейди на https://pypi.org/manage/account/publishing/
    - Нажми **Add a new pending publisher**
    - **PyPI Project Name**: `pairscan-rmr`
-   - **Owner**: `pairscan` (или твой GitHub username)
+   - **Owner**: `pairscan` (это твой GitHub username — поле принимает и users, и orgs одинаково)
    - **Repository name**: `ratio-mean-reversion`
    - **Workflow name**: `publish.yml`
    - **Environment name**: оставить пустым (на environment'ы не гейтим)
